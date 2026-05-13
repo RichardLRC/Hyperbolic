@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Project data & outputs
+*.pkl
+*.pt
+*.npy
+*.npz
+embeddings/cached/
+hyperbolic/trained/
+wandb/
+
+# Logs
+*.log
